@@ -5,7 +5,7 @@ description: >
   line quality, copy consistency, and proofreading priority. Diagnoses what
   kind of revision a draft needs and in what order. Pass the draft and the
   edit level, if known. Read-only: reports findings, doesn't edit. For deep
-  adversarial critique on a single focus area, use @critic instead.
+  adversarial critique on a single focus area, use `critic` instead.
 model: sonnet
 skills:
   - editorial-review

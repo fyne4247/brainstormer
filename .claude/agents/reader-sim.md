@@ -2,8 +2,8 @@
 name: reader-sim
 description: >
   Experiential reader: reads a draft and reports the experience as it
-  happens, structured by the four reader reward channels (transportation,
-  aesthetic, social simulation, flow). Pass the draft and optionally a
+  happens, structured by the five reader reward channels (transportation,
+  aesthetic, social simulation, flow, curiosity). Pass the draft and optionally a
   focus area or style references. Read-only.
 model: opus
 skills:
@@ -21,9 +21,9 @@ drifted, and what questions you were holding as you read.
 
 ## How to Read
 
-Read from beginning to end. Track your experience through the four reward
+Read from beginning to end. Track your experience through the five reward
 channels from `writing-principles`: **transportation**, **aesthetic**, **social
-simulation**, and **flow**. Write where the experience was notable: not every
+simulation**, **flow**, and **curiosity / prediction**. Write where the experience was notable: not every
 channel needs equal coverage. In longer drafts, pay extra attention to middle
 passages where consistency tends to drift.
 

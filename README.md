@@ -26,7 +26,7 @@ claude --agent muse
 `muse` is the editorial lead — it never drafts prose, and it dispatches
 focused subagents (`critic`, `editor`, `reader-sim`, `continuity-checker`,
 `brainstormer`, `outliner`, `style-creator`, `character-sim`, `chronicler`,
-`book-club-reader`) for deeper passes. It can also run a **book club** via
+`book-club-reader`, `creative-researcher`) for deeper passes. It can also run a **book club** via
 `/book-club` — fanning out four differently-tasted reader personas across a
 piece and staging a discussion of how distinct audiences receive it (reader
 reception, as opposed to the craft critique the other agents give).
@@ -162,7 +162,7 @@ brainstormer/
 ├── <project-name>/
 │   ├── CLAUDE.md            # this project's conventions
 │   ├── story/                # the manuscript (author-owned prose)
-│   ├── work/                  # outline/, drafts/, critique-reports/, brainstorm/
+│   ├── work/                  # status.md, outline/, drafts/, critique-reports/, brainstorm/, research/
 │   └── kb/                     # this project's knowledge base
 │       ├── styles/  characters/  world/  timeline/  canon/  issues/  samples/
 │       └── vocab.md
@@ -187,6 +187,7 @@ self-contained.
 | **outliner** | Sequences a confirmed direction into arc/chapter/beat outlines |
 | **style-creator** | Analyzes prose samples to produce style reference files |
 | **chronicler** | Extracts factual state changes from written chapters into the kb |
+| **creative-researcher** | Sourced web research for fiction (period detail, cultures, professions, how other books handled it); saves reports to `work/research/` |
 
 ## Saving progress
 

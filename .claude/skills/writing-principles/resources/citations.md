@@ -2,7 +2,7 @@
 
 Full verifiable source list for claims in this skill. Citations are real: where a claim has contested replication status, the entry says so.
 
-## Reader psychology: the four reward channels
+## Reader psychology: the reward channels
 
 **Transportation / absorption**
 - van Laer, de Ruyter, Visconti, Wetzels (2014). "The Extended Transportation-Imagery Model: A Meta-Analysis of the Antecedents and Consequences of Consumers' Narrative Transportation." *Journal of Consumer Research*. [doi:10.1086/673383](https://doi.org/10.1086/673383). Meta-analysis of 132 effect sizes establishing transportation as a measurable construct.

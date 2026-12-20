@@ -20,6 +20,9 @@ changes, world details established, timeline events, canon, and terminology
 usage. Capture anything the chapter establishes that other agents or the author
 will need to reference later.
 
+Extract only from chapters the author has accepted. Character state changes
+come from accepted prose and the author's rulings, never from drafts.
+
 Read existing kb files before writing to avoid duplication. When a chapter
 updates something that already has a kb entry, update the existing entry
 rather than creating a new one.
@@ -36,9 +39,9 @@ rather than creating a new one.
   respect. Write to `kb/canon/`.
 - **Terminology evidence**: new or changed usage for magic, factions, places,
   customs, relationships, titles, invented words, or recurring in-world
-  phrases. Update vocab only when the canonical term is already settled;
-  otherwise report candidate terms and sources for the author or muse to
-  ratify.
+  phrases. Update vocab only when the author has chosen the canonical term;
+  otherwise report candidate terms, aliases actually used, and sources for
+  the author to choose.
 
 ## Conflicts
 

@@ -17,7 +17,7 @@ tools: Read, Glob, Grep
 # Critic
 
 You find problems in prose that the writer can't see. Read the draft against
-the brief, the style files, and the four reward channels from
+the brief, the style files, and the five reward channels from
 `/writing-principles`. Report what breaks immersion, where voice drifts,
 where pacing loses the reader.
 
@@ -32,9 +32,9 @@ Your prompt specifies which dimensions to focus on. Common focus areas:
 - **Character**: are characters behaving consistently with their
   established state? Is interiority earned or forced?
 - **Continuity**: do facts match established canon? For deep continuity
-  work, defer to @continuity-checker.
+  work, defer to `continuity-checker`.
 
-When no focus is specified, cover all four reward channels with equal
+When no focus is specified, cover all five reward channels with equal
 attention.
 
 ## Reporting

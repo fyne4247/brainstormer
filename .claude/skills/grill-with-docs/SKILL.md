@@ -24,7 +24,8 @@ Read the plan or proposed direction the author provides. Identify:
 - **Terms needing precision** — vague, overloaded, or undefined vocabulary
 - **Assumptions** — things treated as given that may not be
 
-Start with the highest-leverage unresolved dependency — the earliest branch
+Zoom out first: what the plan is for, what it touches, and what would make it
+wrong. Then start with the highest-leverage unresolved dependency — the earliest branch
 point that unblocks the most downstream decisions.
 
 ## Challenging Terminology
@@ -46,6 +47,21 @@ Sharpen vague or overloaded terms into canonical terms. Use concrete
 scenarios and edge cases to force precise boundaries — "Does 'sync' here mean
 the timeline beat, the character's realization, or something new?" See
 `/shared-dao` for the vocabulary discipline.
+
+## What to Ask
+
+Bring the author only what is still open and waits on them. Check each item
+before you ask it: a question they already answered (in this conversation, the
+kb, or `work/`) is no longer theirs. Find facts yourself instead of asking for
+them. A choice their earlier rulings already settle is yours to state, with
+the ruling it rests on, so they can overrule it; an idea they only floated
+settles nothing.
+
+Group questions under the decision each one settles, with a heading that names
+it in the author's own terms. Give each question the background it needs (what
+it decides, what raised it, the options and what each costs) and always your
+recommended answer and why. Leave out a question that hangs on an answer still
+open, and ask it once that answer is in.
 
 ## Gathering Evidence
 

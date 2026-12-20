@@ -42,7 +42,8 @@ claude --agent muse
 `muse` is the editorial lead (see `.claude/agents/muse.md`) — it never drafts
 prose, and it dispatches focused subagents (`critic`, `editor`, `reader-sim`,
 `continuity-checker`, `brainstormer`, `outliner`, `style-creator`,
-`character-sim`, `chronicler`) for deeper passes.
+`character-sim`, `chronicler`, `book-club-reader`, `creative-researcher`) for
+deeper passes.
 
 ## Project layout
 
@@ -55,7 +56,7 @@ brainstormer/
 ├── <project-name>/
 │   ├── CLAUDE.md              # this project's conventions
 │   ├── story/                 # the manuscript (author-owned prose)
-│   ├── work/                  # outline/, drafts/, critique-reports/, brainstorm/
+│   ├── work/                  # status.md, outline/, drafts/, critique-reports/, brainstorm/, research/
 │   └── kb/                    # this project's knowledge base
 │       ├── styles/  characters/  world/  timeline/  canon/  issues/  samples/
 │       └── vocab.md

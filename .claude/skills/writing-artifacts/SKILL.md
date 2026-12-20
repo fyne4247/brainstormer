@@ -15,10 +15,12 @@ description: >
 
 ```text
 work/
+  status.md              # current-state note: chapters, critique rounds, open questions, trials
   outline/               # current outline being worked
   drafts/                # draft iterations (v1, v2, etc.)
   critique-reports/      # critic output for each round
   brainstorm/            # brainstorm captures and synthesis
+  research/              # creative-researcher reports
 ```
 
 ## KB Layout
@@ -51,5 +53,11 @@ always authoritative.
 
 ## Promotion
 
-When a drafting effort completes, promote *knowledge* from work/ to kb/: not
-raw artifacts. Brainstorm captures and draft iterations stay in work/.
+The kb records accepted prose and the author's rulings, not raw artifacts.
+Record a ruling in kb/ as soon as the author makes it, and an accepted
+chapter's facts once the author accepts it (the chronicler's job). Brainstorm
+captures, draft iterations and trials stay in work/.
+
+Keep `work/status.md` current as the session moves: which chapters are in
+progress, critique rounds run, open questions waiting on the author, and which
+ideas are trials rather than decisions.

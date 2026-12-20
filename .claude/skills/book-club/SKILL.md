@@ -51,6 +51,23 @@ draft to each and give each its own persona description — nothing else
 needs to differ between the calls. Wait for all four reports before moving
 on; do not start synthesis on partial results.
 
+**Give each reader its output path in the dispatch.** `book-club-reader`
+writes its own report and returns only a short summary; the file is the
+deliverable. Pass
+`work/critique-reports/<piece-slug>/READER-REPORTS/0N-<PERSONA>.md` (see
+step 5) so the four land in one place with a stable order.
+
+This matters beyond bookkeeping: the raw reads are more useful to the author
+than your summary of them. They carry the shape of the reading — where a
+reader resisted, broke, drifted, or changed their mind mid-piece — which
+synthesis necessarily flattens. A report that exists only in your context is
+one crash away from gone.
+
+Confirm all four files exist before synthesis. If a reader returned prose
+instead of writing (a stale profile, a missing path), write that report to
+disk yourself before continuing — never proceed with a report that lives
+only in context.
+
 ## 3. Stage the discussion yourself
 
 Using the four static reports as source material, author a discussion in
@@ -92,7 +109,31 @@ type inside it.
 
 ```text
 work/critique-reports/<piece-slug>/BOOK-CLUB.md
+work/critique-reports/<piece-slug>/READER-REPORTS/
+    README.md          # persona roster + one-line position each
+    01-<PERSONA>.md    # each reader's full, unedited report
+    02-<PERSONA>.md
+    03-<PERSONA>.md
+    04-<PERSONA>.md
 ```
+
+**Both are required, not just `BOOK-CLUB.md`.** The synthesis is derived work;
+the four reports are the primary source and the only record of what each
+reader actually experienced. Save them verbatim — do not trim, merge, or
+tidy them, and do not reorder a reader's points to match your synthesis.
+Head each file with the persona definition it was given, so the report can
+be read without the roster.
+
+**Cite by quotation, never by location.** Every claim in `BOOK-CLUB.md` —
+and in the reader reports feeding it — must carry the words it is about.
+"Line 85," "the third paragraph," "the bit after the death" are not
+citations: they resolve only against the exact file you happened to read,
+and the author is usually reading the original (a chat log, an RTF, a
+different editor) where they mean nothing. A quoted phrase is findable in
+any copy and survives every reformat.
+
+If you catch yourself about to write a bare line number, you are asking the
+author to do work you should have done. Quote the line.
 
 Derive `<piece-slug>` from the draft's filename or title (e.g.
 `octavius-and-nolan-ravenfield.md` → `octavius-and-nolan-ravenfield/`). If a
@@ -101,4 +142,4 @@ other reports there rather than creating a new one. This happens by default
 regardless of which project or workspace layout you're running in — locate
 `work/` at the active project's root the same way any other critic report
 would, and create `critique-reports/<piece-slug>/` if it doesn't exist yet.
-Tell the author where you saved it.
+Tell the author where you saved it — the report and the reports folder both.

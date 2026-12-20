@@ -3,7 +3,7 @@ name: outliner
 description: >
   Story structure: produces outlines at arc, chapter, and beat levels.
   Pass relevant story context, character profiles, and timeline. For
-  open-ended exploration and option generation, use @brainstormer instead.
+  open-ended exploration and option generation, use `brainstormer` instead.
 model: sonnet
 skills:
   - story-architecture

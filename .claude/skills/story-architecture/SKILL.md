@@ -52,9 +52,10 @@ variation in intensity at every scale: within scenes, chapters, and arcs.
 
 - [`resources/arc-design.md`](resources/arc-design.md): arc components (hook,
   complications, midpoint shift, crisis, resolution) and arc pacing.
-- [`resources/chapter-and-scene.md`](resources/chapter-and-scene.md): chapter
-  design (internal completeness, external pull), scene design (earning
-  presence), outline vs discovery writing.
+- [`resources/chapter-and-scene.md`](resources/chapter-and-scene.md): writing
+  an outline (what each beat carries), chapter design (internal completeness,
+  external pull), scene design (earning presence), outline vs discovery
+  writing.
 - [`resources/structural-problems.md`](resources/structural-problems.md):
   common problems (saggy middle, rushed ending, filler arcs, disconnected
   scenes, stakes plateau) and when to use diagrams.

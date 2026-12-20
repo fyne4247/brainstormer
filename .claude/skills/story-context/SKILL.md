@@ -56,7 +56,7 @@ Writers need enough to stay in voice and on-canon, not everything ever written:
   project-specific meanings
 
 Tell the writer where to find more if it needs to explore, for example: "the
-full arc outline is in `work/outline/`; focus on the Route 1 section." Avoid
+full arc outline is in `work/outline/`; focus on the second act." Avoid
 passing everything preemptively.
 
 ### Critics
@@ -67,6 +67,7 @@ Critics need the draft plus enough context to judge it against:
 - **The scene brief or outline**: so the critic can check whether the draft
   achieved what it was supposed to
 - **Relevant style files**: so voice critics can compare against the target
+- **Character state**: so character and continuity critics can check it
 - **Prior chapters for continuity**: so continuity critics can cross-reference
 - **Author intent**: the direction the author discussed, via materialized
   decision notes or directly in the prompt
@@ -96,6 +97,14 @@ exploring fresh territory.
   files, timeline entries, and vocab files for deduplication
 - **Continuity-checker**: the draft plus canon, timeline, character state, and
   vocab files for any domains the draft touches
+- **Character-state contradiction**: never patch character state from a
+  draft. Flag it; update only after the author confirms.
+
+### Research
+
+- **Creative-researcher**: the specific question, the story context it serves
+  (period, place, who the characters are), and what the story currently
+  assumes, so it can flag where the assumption is wrong
 
 ## Cross-Phase Context
 
@@ -113,6 +122,6 @@ brainstormer could choose the wrong name for a concept, pass the relevant
 for magic systems, factions, recurring in-world phrases, titles, relationship
 labels, and terms the author corrected during conversation.
 
-When a session settles terminology, record it before handoff: canonical name,
+When the author chooses terminology during a session, record it before handoff: canonical name,
 meaning, aliases still in circulation, and boundaries that prevent likely
 confusion.
