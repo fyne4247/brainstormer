@@ -61,6 +61,12 @@ SKIP_DIRS = {".git", ".claude", "node_modules", "__pycache__", "_merge-review", 
 STYLE_DIR = "styles"
 STYLE_KEEP = ["STYLE_INDEX.md", "MASTER_STYLE_REPORTstyle report.md"]
 
+# Manuscript and drafts are not copied in either: the snapshot is the project's
+# knowledge (kb, outline, notes), small enough to read in one go. Muse opens
+# the chapter being worked on directly. These are listed by path at the end.
+MANUSCRIPT_DIRS = {"story", "drafts", "chapters", "manuscript",
+                   "critique-reports", "reviews", "editorial", "research"}
+
 # Reading order for the flattened snapshot, keyed by the leaf directory name
 # that holds the .md files (e.g. "characters" for kb/characters/*.md). Sections
 # not listed here sort after all listed ones, alphabetically by leaf name.
@@ -149,12 +155,24 @@ def style_guides() -> list[Path]:
     return [WORKSPACE_ROOT / STYLE_DIR / n for n in STYLE_KEEP if (WORKSPACE_ROOT / STYLE_DIR / n).is_file()]
 
 
+def is_manuscript_file(project_dir: Path, p: Path) -> bool:
+    return any(part.lower() in MANUSCRIPT_DIRS for part in p.relative_to(project_dir).parts[:-1])
+
+
+def manuscript_files(project_dir: Path) -> list[Path]:
+    return sorted(p for p in all_md_files(project_dir) if is_manuscript_file(project_dir, p))
+
+
 def other_style_files(project_dir: Path) -> list[Path]:
     return sorted(p for p in all_md_files(project_dir) if is_style_file(project_dir, p))
 
 
 def collect_md_files(project_dir: Path) -> list[Path]:
-    files = [p for p in all_md_files(project_dir) if not is_style_file(project_dir, p)]
+    files = [
+        p
+        for p in all_md_files(project_dir)
+        if not is_style_file(project_dir, p) and not is_manuscript_file(project_dir, p)
+    ]
     # Sort by section reading order (SECTION_ORDER), then by leaf directory
     # name for unlisted sections, then filename. Root-level files sort last.
     def key(p: Path):
@@ -227,6 +245,13 @@ def build(project_dir: Path, project_name: str, annotated: bool = False) -> str:
             lines.append("")
             lines.extend(f"- `{p.relative_to(project_dir).as_posix()}`" for p in others)
             lines.append("")
+
+    manuscript = manuscript_files(project_dir)
+    if manuscript:
+        lines.append("# manuscript, drafts and reports (not included; open individually)")
+        lines.append("")
+        lines.extend(f"- `{p.relative_to(project_dir).as_posix()}`" for p in manuscript)
+        lines.append("")
     return "\n".join(lines).rstrip() + "\n"
 
 

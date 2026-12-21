@@ -137,7 +137,10 @@ edit the individual file (muse uses the `source:` comment to find it) and let
 the next save regenerate the snapshots. Project `CLAUDE.md` files are excluded from the export, as are `samples/` and
 `_merge-review/` folders. Style libraries are not copied in whole: the snapshot
 carries the workspace `styles/STYLE_INDEX.md` and master style report, then lists
-the project's other style files by path for muse to open on demand. A project can
+the project's other style files by path for muse to open on demand. Manuscript,
+drafts and reports (`story/`, `drafts/`, `chapters/`, `critique-reports/`,
+`reviews/`, `editorial/`, `research/`) are listed by path, not copied, so the
+snapshot stays the project's knowledge and muse opens the chapter in hand directly. A project can
 leave out more with a `.flattenignore` file (one glob per line; a trailing `/`
 means a folder). And
 `exports/` is git-ignored so the regenerated files don't clutter version
