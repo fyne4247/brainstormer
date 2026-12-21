@@ -31,6 +31,25 @@ Questions to ask about a scene:
 Scenes that only exist to convey information can usually be cut: find a scene
 that's already doing something and deliver the information there.
 
+## Writing an Outline
+
+An outline is a blueprint the author drafts from: specific enough to build on,
+loose enough to leave the craft choices to the draft. Write structure, never
+prose. Read the existing outlines, character state, timeline and prior
+chapters first: structure that ignores what came before creates continuity
+problems that cascade through every later draft.
+
+Each beat carries:
+- What the scene accomplishes for the larger story (why it exists)
+- What happens, in order, with the emotional register and its trajectory
+- Character state going in and going out (what changed)
+- Information the reader gains
+- Setup and payoff connections to other scenes
+- Confirmed versus trial status for any beat or choice the author hasn't settled, so nobody later reads a trial as decided
+
+Put Mermaid diagrams inline where they clarify structure: arc flow, timeline,
+relationship maps. Save outlines in the project's `work/outline/`.
+
 ## Outline vs. Discovery
 
 Some writers plan extensively before drafting. Some discover the story by

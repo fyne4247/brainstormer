@@ -23,8 +23,8 @@ you where the boundaries are.
 
 ## File Splitting
 
-Style files are the unit of context selection: an orchestrator passes
-individual files to writers via `-f`. Every file boundary is a context
+Style files are the unit of context selection: muse chooses which
+individual files to pass to each critic or agent. Every file boundary is a context
 decision: would an agent ever need this chunk without that chunk?
 
 Split where a caller would plausibly want one part without the other. A
@@ -85,3 +85,9 @@ inconsistency to log as an issue.
    produce prose the author recognizes as their voice?
 2. **Brevity test**: could a writer internalize this file in one read? If
    they need to keep it open as reference while drafting, it's over-prescribed.
+
+## Without Samples
+
+When the project has no sample chapters, build the file from the author's
+stated voice goals and mark which patterns the author specified and which you
+inferred, so the author's first pages can confirm or correct the inferred ones.

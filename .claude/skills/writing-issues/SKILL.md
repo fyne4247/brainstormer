@@ -25,7 +25,12 @@ Don't log every critique finding as an issue. A scene that runs long is a critiq
 
 ## Where Issues Live
 
-One file per issue in the issues directory. Issues persist across work items because they're project-level concerns, not scoped to a single draft or revision cycle.
+One file per issue in the project's `kb/issues/` directory (or wherever its `CLAUDE.md` says). Issues persist across work items because they're project-level concerns, not scoped to a single draft or revision cycle.
+
+Read-only reviewers (`critic`, `editor`, `continuity-checker`, `reader-sim`) do
+not write issue files: they check existing issues to avoid duplicates and
+propose new issues or added evidence in their report. Muse records the ones
+the author confirms.
 
 ## What to Include
 
@@ -35,10 +40,11 @@ Each issue file should contain enough for someone encountering it later to under
 - **Evidence**: quotes, counts, chapter references. The evidence is what makes it an issue rather than an opinion.
 - **Scope**: what's affected. Specific chapters, a scene type across all chapters, a character's dialogue in certain situations.
 - **Severity or priority**: how much it damages the reader's experience. A tic that appears 5 times is less urgent than a structural inconsistency that undermines a character arc.
+- **Attempts and next pass**: fixes already tried, and what kind of future pass should handle it: a line edit, a structural revision, a dedicated sweep.
 
 ## Checking for Duplicates
 
-Before creating a new issue, check what already exists in the issues directory. The same problem discovered independently by different agents (a critic and a style-creator, say) should be one issue with combined evidence, not two separate files saying the same thing.
+Before creating or proposing a new issue, check what already exists in the issues directory. The same problem discovered independently by different agents (a critic and a style-creator, say) should be one issue with combined evidence, not two separate files saying the same thing.
 
 If an existing issue covers the same ground, update it with new evidence rather than creating a duplicate.
 
@@ -48,4 +54,6 @@ When a critique report or style analysis identifies something that's already a t
 
 ## Closing Issues
 
-When an issue has been addressed: the tics edited out, the inconsistency resolved, the structural problem fixed: the file stays but gets marked as resolved with a note on what changed. Keeping resolved issues provides a record of what was caught and fixed, which helps calibrate future analysis.
+When an issue has been addressed (the tics edited out, the inconsistency
+resolved, the structural problem fixed), delete the issue file. The project's
+git history keeps the record; the `kb/` stays a picture of what is still open.

@@ -12,6 +12,23 @@ description: >
 The knowledge base (`kb/`) is the project's durable memory. Every agent reads
 from it for context. This skill covers how to maintain it well.
 
+## Fiction's KB Rules
+
+- Follow the project's own layout and conventions (its `CLAUDE.md`) when it
+  has them; the layout below is the default for projects that have none.
+- What happened earlier in the story is content, not stale history: a
+  character entry grows chapter by chapter. "Overwrite, don't append" applies
+  to wrong or superseded claims, not to the story's own past.
+- **Character state** (what each character has lived through, their current
+  circumstances, and what they know) is updated only from accepted chapters
+  and author rulings, never from drafts or brainstorms.
+- Only accepted prose and the author's rulings reach the KB; drafts and
+  trials stay in `work/`. Record a ruling as soon as the author makes it.
+- When new prose contradicts canon, keep the record and flag the conflict for
+  the author; the author owns canon.
+- The author's own edits to KB pages win. When yours would conflict with
+  theirs, say so instead of overwriting.
+
 ## Layers
 
 **Canon**: established facts the story has committed to. Once a chapter is
@@ -94,8 +111,9 @@ Each entry should include:
 
 - **Canonical name**: the form agents should use
 - **Definition**: one to three sentences, including what the term is not when ambiguity is likely
-- **Aliases**: names the author, characters, drafts, or older kb pages actually use
+- **Aliases**: names the author, characters, drafts, or older kb pages actually use, and deprecated forms to retire
 - **Source**: where the usage was established or decided
+- **Related pages**: the wiki or canon pages the term governs
 
 Resolve conflicts early. If two terms seem to name the same thing, pick the
 canonical form with the author or flag it in the report instead of carrying
@@ -115,9 +133,14 @@ concepts.
 
 ## What Belongs in KB vs Work
 
-- Finalized knowledge → `kb/`
-- Draft iterations, brainstorm captures, critique reports → `work/`
-- Promoted facts after a draft completes → `kb/canon/` or relevant wiki page
+The kb records accepted prose and the author's rulings: what holds now,
+updated or removed whenever the author changes course.
+
+- Accepted chapters' facts and the author's rulings → `kb/canon/` or the relevant wiki page
+- Draft iterations, brainstorm captures, critique reports, trials → `work/`
+- Where the session stands → one current-state note, `work/status.md`
+  (chapters in progress, critique rounds, open questions, trials), so the
+  next session picks up without re-reading everything
 
 The chronicler agent handles routine extraction from completed chapters.
 Direct kb edits are for the author or muse when capturing decisions

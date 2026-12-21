@@ -8,13 +8,16 @@ description: >
 
 Capture story brainstorming as minimal working notes that preserve creative freedom. The core principle: record what was stated, mark what was suggested, and don't fill gaps the author left open.
 
-## Report Structure
+## Brainstorm Report
 
 When producing a standalone brainstorm document, tag all generated content
 as `<AI>` since none came from the author:
 
 ```markdown
 # [Topic]: [Angle]
+
+## The Need
+<AI>The creative need you read behind the question, in a sentence or two.</AI>
 
 ## Approach
 <AI>What direction you explored and why.</AI>
@@ -32,13 +35,27 @@ as `<AI>` since none came from the author:
 <AI>Questions the author should consider before committing.</AI>
 ```
 
+Open with the need: the first phrasing of a brainstorm question is often a
+surface framing of a deeper creative need (`/intent-modeling`), and stating
+your read lets the author correct it before weighing options.
+
+Present options and tradeoffs, not a recommendation: convergence is the
+author's. Make each option concrete enough to evaluate and distinct enough to
+be a different choice. A good open question reframes the decision space.
+
+Save the document as `work/brainstorm/brainstorm-[topic].md` in the project.
+
+## Capturing the Author's Ideas
+
+When recording a brainstorm the author leads, capture it as follows.
+
 ## Source Tagging
 
 **Default: untagged text = the author said it.** Most brainstorming content comes from the author, so untagged is the common case.
 
 Three tags for special context:
 
-**`<AI>...</AI>`**: AI suggestions and possibilities. Use when offering ideas the author didn't state. Keep brief: 2-3 options, not exhaustive lists.
+**`<AI>...</AI>`**: AI suggestions and possibilities. Use when offering ideas the author didn't state. Keep brief: a few concrete options, not exhaustive lists.
 
 **`<hidden>...</hidden>`**: Author-only information for planned reveals. Secret motivations, future twists, behind-the-scenes reasoning that readers and characters don't know yet.
 
