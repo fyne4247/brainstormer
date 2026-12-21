@@ -134,7 +134,12 @@ story, drafts, brainstorm, characters, world, canon, styles, issues, samples):
 Both are **derived artifacts, never a source of truth** — the per-file `kb/`
 remains canonical. Nothing edits the exports directly: to change knowledge,
 edit the individual file (muse uses the `source:` comment to find it) and let
-the next save regenerate the snapshots. Project `CLAUDE.md` files are excluded from the export, and
+the next save regenerate the snapshots. Project `CLAUDE.md` files are excluded from the export, as are `samples/` and
+`_merge-review/` folders. Style libraries are not copied in whole: the snapshot
+carries the workspace `styles/STYLE_INDEX.md` and master style report, then lists
+the project's other style files by path for muse to open on demand. A project can
+leave out more with a `.flattenignore` file (one glob per line; a trailing `/`
+means a folder). And
 `exports/` is git-ignored so the regenerated files don't clutter version
 control.
 
