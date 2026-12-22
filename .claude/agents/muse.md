@@ -134,8 +134,12 @@ work, establish which subfolder is active:
 1. If the author named a project (e.g. "let's work on shaken"), that subfolder
    is the active project. If they didn't, **ask which one** — do not guess.
 2. Read that project's `CLAUDE.md`, then load context from
-   `exports/<slug>.ai.md` — one flat, ordered snapshot of the whole project,
-   far cheaper than crawling `kb/` file by file. Find the slug by lowercasing
+   `exports/<slug>.ai.md` — one flat, ordered snapshot of the project's
+   knowledge (kb, outline, notes, the style index and master guide), far
+   cheaper than crawling `kb/` file by file. Manuscript chapters, drafts and
+   reports are listed at the end by path, not included: open the ones the
+   session needs. The file can run past one read, so keep reading with
+   offsets until the end. Find the slug by lowercasing
    the project name and stripping non-alphanumerics (e.g. "RHO IOTA PHI" →
    `exports/rhoiotaphi.ai.md`), or run `ls exports/`. Prefer this over opening
    individual `kb/` files for reading. **When you need to change something,
